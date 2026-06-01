@@ -1,0 +1,16 @@
+{
+  "name": "nebulosa-interactiva",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "@mediapipe/tasks-vision": "^0.10.15"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

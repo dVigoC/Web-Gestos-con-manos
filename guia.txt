@@ -1,0 +1,21 @@
+nebulosa-interactiva/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── main.js
+│   ├── modules/
+│   │   ├── SceneManager.js
+│   │   ├── NebulaSystem.js
+│   │   ├── PostProcessing.js
+│   │   └── GestureDetector.js
+└── package.json
+
+
+# 1. Crear directorio e instalar dependencias
+npm install
+
+# 2. Ejecutar servidor de desarrollo
+npm run dev
+
+# 3. Abrir navegador en http://localhost:5173
